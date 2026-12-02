@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ff8128555-cmd.github.io/dream-land-painting-/sitemap.xml
